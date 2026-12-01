@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Branding Agency Bogor | Kreasi Visual</title>
+  <meta name="description" content="Kreasi Visual adalah Branding Agency Bogor yang membantu bisnis membangun identitas brand, website development, dan digital marketing berbasis data.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="Beranda Kreasi Visual">
+        <span class="logo-placeholder">[LOGO]</span>
+        <span class="brand-name">Kreasi Visual</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#tentang">Tentang Kami</a></li>
+          <li class="nav-dropdown-wrap">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-trigger"
+              id="services-menu-btn"
+              aria-expanded="false"
+              aria-controls="services-dropdown"
+            >
+              Layanan
+              <svg class="icon-caret" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <ul class="nav-dropdown" id="services-dropdown" hidden>
+              <li><a class="dropdown-link" href="#layanan" data-open-service="branding">Jasa Branding Bogor</a></li>
+              <li><a class="dropdown-link" href="#layanan" data-open-service="website">Jasa Pembuatan Website Bogor</a></li>
+              <li><a class="dropdown-link" href="#layanan" data-open-service="performance">Jasa Performance Marketing Bogor</a></li>
+              <li><a class="dropdown-link" href="#layanan" data-open-service="video">Jasa Pembuatan Video Marketing</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="#proses">Proses Kerja</a></li>
+          <li><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary header-cta" href="#konsultasi">Jadwalkan Audit Brand</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Buka menu navigasi"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <nav aria-label="Navigasi seluler">
+          <ul class="mobile-nav-list">
+            <li><a class="mobile-nav-link" href="#tentang">Tentang Kami</a></li>
+            <li><a class="mobile-nav-link" href="#layanan" data-open-service="branding">Jasa Branding Bogor</a></li>
+            <li><a class="mobile-nav-link" href="#layanan" data-open-service="website">Jasa Pembuatan Website Bogor</a></li>
+            <li><a class="mobile-nav-link" href="#layanan" data-open-service="performance">Jasa Performance Marketing Bogor</a></li>
+            <li><a class="mobile-nav-link" href="#layanan" data-open-service="video">Jasa Pembuatan Video Marketing</a></li>
+            <li><a class="mobile-nav-link" href="#proses">Proses Kerja</a></li>
+            <li><a class="mobile-nav-link" href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-primary mobile-drawer-cta" href="#konsultasi">Jadwalkan Audit Brand</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Hero (Dark Indigo Band) -->
+    <section class="hero-section section-dark">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="motif-rule" aria-hidden="true"></div>
+          <h1><span class="text-accent-dark">Branding Agency Bogor</span> untuk Bisnis yang Ingin Naik Kelas dan Tumbuh Lebih Cepat</h1>
+          <p class="hero-lead">
+            Kreasivisual adalah Branding Agency Bogor yang membantu bisnis membangun identitas brand yang kuat, profesional, dan dipercaya pasar. Kami menggabungkan strategi branding, website development, dan digital marketing berbasis data untuk meningkatkan konversi dan pertumbuhan bisnis secara terukur.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#konsultasi">Jadwalkan Audit Brand</a>
+            <a class="btn btn-outline-light" href="#layanan">Lihat Ruang Lingkup Layanan</a>
+          </div>
+          <dl class="hero-facts">
+            <div class="hero-fact-item">
+              <dt>Fokus Layanan</dt>
+              <dd>Branding, Website, Performance Marketing, Video</dd>
+            </div>
+            <div class="hero-fact-item">
+              <dt>Jangkauan</dt>
+              <dd>Bogor, Jabodetabek, dan Nasional</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="media-placeholder media-hero" role="img" aria-label="Placeholder foto tim Kreasi Visual belum diunggah">
+            <span class="placeholder-tag">[FOTO TIM KREASI VISUAL: BELUM DIUNGGAH]</span>
+            <figcaption class="placeholder-note">Slot visual utama (rasio 4:5) siap diisi foto tim atau showcase proyek.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Role & Business Owner Pain Points -->
+    <section class="section-light" id="tentang">
+      <div class="container split-editorial">
+        <div class="editorial-col">
+          <div class="motif-rule" aria-hidden="true"></div>
+          <h2>Peran Kreasi Visual sebagai <span class="text-accent">Branding Agency Bogor</span></h2>
+          <p>
+            Sebagian besar bisnis sebenarnya punya produk atau layanan yang bagus. Namun tanpa positioning yang kuat dan sistem marketing yang tepat, pasar sulit mengenali keunggulan tersebut.
+          </p>
+          <p>
+            Kreasi Visual hadir sebagai Branding Agency Bogor yang membantu bisnis dikenal, dipercaya, dan dipilih oleh pelanggan yang tepat. Kami membangun fondasi brand sekaligus menjalankan strategi digital untuk menciptakan pertumbuhan yang bisa diukur.
+          </p>
+        </div>
+
+        <div class="editorial-panel">
+          <h2>Masalah yang sering dialami <span class="text-accent">Bisnis Owner</span></h2>
+          <ul class="pain-list">
+            <li>
+              <svg class="icon-marker" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M10 6V10.5M10 13.5H10.01" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+              </svg>
+              <span>Lead belum stabil</span>
+            </li>
+            <li>
+              <svg class="icon-marker" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M10 6V10.5M10 13.5H10.01" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+              </svg>
+              <span>Penjualan sulit naik</span>
+            </li>
+            <li>
+              <svg class="icon-marker" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M10 6V10.5M10 13.5H10.01" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+              </svg>
+              <span>Brand kalah kuat dibanding kompetitor</span>
+            </li>
+            <li>
+              <svg class="icon-marker" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M10 6V10.5M10 13.5H10.01" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+              </svg>
+              <span>Sudah beriklan tetapi tidak jelas hasilnya</span>
+            </li>
+            <li>
+              <svg class="icon-marker" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M10 6V10.5M10 13.5H10.01" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+              </svg>
+              <span>Biaya marketing terasa besar namun tidak terkontrol</span>
+            </li>
+          </ul>
+          <p class="pain-summary">
+            Biasanya masalahnya bukan di produk, melainkan pada <strong>strategi &amp; eksekusi marketing</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Service Explorer -->
+    <section class="section-tint" id="layanan">
+      <div class="container">
+        <div class="section-head">
+          <div class="motif-rule" aria-hidden="true"></div>
+          <h2>Layanan Kami</h2>
+          <p class="section-sub">Pilih layanan di sebelah kiri untuk melihat fokus pekerjaan dan dampaknya bagi bisnis Anda.</p>
+        </div>
+
+        <div class="service-explorer">
+          <div class="service-tablist" role="tablist" aria-label="Daftar layanan Kreasi Visual">
+            <button type="button" class="service-tab" role="tab" id="tab-branding" aria-selected="true" aria-controls="panel-branding" data-service="branding">
+              <span class="tab-num">01</span>
+              <span class="tab-title">Jasa Branding Bogor</span>
+            </button>
+            <button type="button" class="service-tab" role="tab" id="tab-website" aria-selected="false" aria-controls="panel-website" data-service="website" tabindex="-1">
+              <span class="tab-num">02</span>
+              <span class="tab-title">Jasa Pembuatan Website Bogor</span>
+            </button>
+            <button type="button" class="service-tab" role="tab" id="tab-performance" aria-selected="false" aria-controls="panel-performance" data-service="performance" tabindex="-1">
+              <span class="tab-num">03</span>
+              <span class="tab-title">Jasa Performance Marketing Bogor</span>
+            </button>
+            <button type="button" class="service-tab" role="tab" id="tab-video" aria-selected="false" aria-controls="panel-video" data-service="video" tabindex="-1">
+              <span class="tab-num">04</span>
+              <span class="tab-title">Jasa Pembuatan Video Marketing</span>
+            </button>
+          </div>
+
+          <div class="service-panels">
+            <article class="service-panel" role="tabpanel" id="panel-branding" aria-labelledby="tab-branding">
+              <h3>Jasa Branding Bogor</h3>
+              <p>Membangun identitas brand yang profesional, kredibel, dan berbeda sehingga lebih mudah dipercaya oleh calon pelanggan.</p>
+              <ul class="panel-points">
+                <li>Positioning brand agar mudah dibedakan dari kompetitor</li>
+                <li>Identitas visual yang konsisten di seluruh titik sentuh pelanggan</li>
+                <li>Fondasi pesan brand untuk mendukung aktivitas penjualan</li>
+              </ul>
+              <a class="btn btn-primary" href="#konsultasi" data-select-service="Jasa Branding Bogor">Diskusikan Jasa Branding</a>
+            </article>
+
+            <article class="service-panel" role="tabpanel" id="panel-website" aria-labelledby="tab-website" hidden>
+              <h3>Jasa Pembuatan Website Bogor</h3>
+              <p>Website dirancang untuk meningkatkan kepercayaan sekaligus membantu konversi dari pengunjung menjadi prospek.</p>
+              <ul class="panel-points">
+                <li>Struktur halaman yang terarah dari edukasi hingga pengajuan prospek</li>
+                <li>Desain responsif yang nyaman dibuka di ponsel maupun desktop</li>
+                <li>Integrasi langsung ke kanal konsultasi bisnis Anda</li>
+              </ul>
+              <a class="btn btn-primary" href="#konsultasi" data-select-service="Jasa Pembuatan Website Bogor">Diskusikan Pembuatan Website</a>
+            </article>
+
+            <article class="service-panel" role="tabpanel" id="panel-performance" aria-labelledby="tab-performance" hidden>
+              <h3>Jasa Performance Marketing Bogor</h3>
+              <p>Kami membantu mendatangkan traffic potensial dan mengubahnya menjadi lead melalui strategi campaign yang terukur.</p>
+              <ul class="panel-points">
+                <li>Penargetan audiens berbasis data bisnis dan target pasar</li>
+                <li>Pelacakan biaya per prospek agar anggaran iklan lebih terkontrol</li>
+                <li>Evaluasi dan optimasi kampanye berkelanjutan</li>
+              </ul>
+              <a class="btn btn-primary" href="#konsultasi" data-select-service="Jasa Performance Marketing Bogor">Diskusikan Performance Marketing</a>
+            </article>
+
+            <article class="service-panel" role="tabpanel" id="panel-video" aria-labelledby="tab-video" hidden>
+              <h3>Jasa Pembuatan Video Marketing</h3>
+              <p>Materi kreatif yang tepat membuat brand lebih menonjol dan performa iklan meningkat.</p>
+              <ul class="panel-points">
+                <li>Konsep visual singkat yang langsung menjawab kebutuhan audiens</li>
+                <li>Materi konten siap pakai untuk kampanye iklan digital</li>
+                <li>Selaras dengan karakter identitas brand Anda</li>
+              </ul>
+              <a class="btn btn-primary" href="#konsultasi" data-select-service="Jasa Pembuatan Video Marketing">Diskusikan Video Marketing</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Integrated Growth Approach -->
+    <section class="section-light" id="pendekatan">
+      <div class="container approach-grid">
+        <div class="approach-media">
+          <figure class="media-placeholder media-studio" role="img" aria-label="Placeholder dokumentasi kerja studio Kreasi Visual belum diunggah">
+            <span class="placeholder-tag">[DOKUMENTASI STUDIO: BELUM DIUNGGAH]</span>
+            <figcaption class="placeholder-note">Slot dokumentasi kolaborasi strategi &amp; eksekusi tim (rasio 4:3).</figcaption>
+          </figure>
+        </div>
+
+        <div class="approach-copy">
+          <div class="motif-rule" aria-hidden="true"></div>
+          <h2>Bagaimana Kami Membantu <span class="text-accent">Bisnis Bertumbuh</span></h2>
+          <p>
+            Pertumbuhan bisnis tidak terjadi secara kebetulan. Dibutuhkan arah yang jelas, pesan yang tepat, serta sistem marketing yang mampu menarik, meyakinkan, dan mengubah audiens menjadi pelanggan.
+          </p>
+          <p>
+            Sebagai branding agency, Kreasi Visual merancang fondasi sekaligus eksekusi yang terintegrasi agar setiap aktivitas marketing memiliki tujuan, ukuran keberhasilan, dan dampak nyata terhadap penjualan.
+          </p>
+          <p class="pillars-heading"><strong>Pendekatan kami menyatukan:</strong></p>
+          <ul class="pillars-list">
+            <li>
+              <svg class="icon-check" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M6.75 10.25L9 12.5L13.5 7.75" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Strategi Brand</span>
+            </li>
+            <li>
+              <svg class="icon-check" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M6.75 10.25L9 12.5L13.5 7.75" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Kekuatan Visual</span>
+            </li>
+            <li>
+              <svg class="icon-check" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M6.75 10.25L9 12.5L13.5 7.75" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Teknologi Digital</span>
+            </li>
+            <li>
+              <svg class="icon-check" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M6.75 10.25L9 12.5L13.5 7.75" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Analisa Data</span>
+            </li>
+            <li>
+              <svg class="icon-check" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M6.75 10.25L9 12.5L13.5 7.75" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Optimasi Berkelanjutan</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Work Process (Dark Indigo 4-Step Editorial Band) -->
+    <section class="section-dark" id="proses">
+      <div class="container">
+        <div class="section-head">
+          <div class="motif-rule" aria-hidden="true"></div>
+          <h2>Proses Kami <span class="text-accent-dark">Bekerja</span></h2>
+          <p class="section-sub section-sub-dark">Agar setiap strategi jelas, terukur, dan bisa dievaluasi dampaknya terhadap pertumbuhan bisnis Anda.</p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="step-number">01</span>
+            <h3>Audit Bisnis &amp; Market Insight</h3>
+            <p>Menganalisa bisnis, target pelanggan, dan kompetitor untuk memastikan setiap keputusan marketing berbasis data.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-number">02</span>
+            <h3>Positioning &amp; Strategi</h3>
+            <p>Merumuskan diferensiasi brand dan jalur akuisisi paling efektif untuk mencapai target pertumbuhan.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-number">03</span>
+            <h3>Aset Branding &amp; Digital</h3>
+            <p>Menyiapkan identitas visual, website, dan materi kampanye yang dirancang untuk meningkatkan konversi.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-number">04</span>
+            <h3>Campaign, Optimasi &amp; Scale</h3>
+            <p>Strategi dijalankan dan terus ditingkatkan melalui analisa performa agar lead dan revenue tumbuh.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Section 6: FAQ Accordion -->
+    <section class="section-light" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <div class="motif-rule" aria-hidden="true"></div>
+          <h2>Pertanyaan Umum seputar <span class="text-accent">Branding Agency Bogor</span></h2>
+          <p>Ringkasan pertanyaan yang paling sering diajukan pemilik bisnis sebelum memulai kerja sama.</p>
+          <a class="btn btn-outline-dark" href="#konsultasi">Ajukan Pertanyaan Spesifik</a>
+        </div>
+
+        <div class="faq-list" id="faq-accordion">
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-ans-1" id="faq-btn-1">
+                <span>Apa itu branding agency?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-ans-1" role="region" aria-labelledby="faq-btn-1">
+              <p>Branding agency adalah perusahaan yang membantu bisnis membangun strategi brand, identitas visual, dan positioning agar lebih dipercaya dan kompetitif di pasar.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-2" id="faq-btn-2">
+                <span>Kenapa bisnis di Bogor membutuhkan branding?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-ans-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>Persaingan bisnis di Bogor dan sekitarnya semakin ketat. Branding membantu bisnis tampil profesional, berbeda dari kompetitor, dan lebih dipercaya oleh calon pelanggan.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-3" id="faq-btn-3">
+                <span>Apa perbedaan branding dan marketing?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-ans-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>Branding membangun fondasi identitas dan positioning bisnis. Marketing adalah aktivitas untuk mempromosikan brand tersebut agar menghasilkan penjualan.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-4" id="faq-btn-4">
+                <span>Berapa biaya jasa branding di Bogor?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-ans-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>Biaya tergantung kebutuhan bisnis, mulai dari basic brand identity hingga full brand strategy dan implementation.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-5" id="faq-btn-5">
+                <span>Apakah Kreasivisual hanya melayani Bogor?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-ans-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>Kami berbasis di Bogor, namun melayani klien secara nasional.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Interactive Consultation Brief Form -->
+    <section class="section-tint" id="konsultasi">
+      <div class="container consult-grid">
+        <div class="consult-intro">
+          <div class="motif-rule" aria-hidden="true"></div>
+          <h2>Mulai Diskusi Kebutuhan <span class="text-accent">Branding Anda</span></h2>
+          <p>
+            Jangan biarkan budget iklan terbuang sia-sia. Ceritakan kondisi brand dan target bisnis Anda agar tim Kreasi Visual dapat menyiapkan rekomendasi langkah awal.
+          </p>
+          <p class="consult-areas">
+            Melayani bisnis di Bogor, Jakarta, Depok, Tangerang, dan seluruh Indonesia melalui sesi konsultasi daring maupun tatap muka.
+          </p>
+        </div>
+
+        <div class="consult-card">
+          <div id="form-status" class="form-status" role="status" aria-live="polite">
+            Isi ringkasan singkat di bawah ini untuk membuat draf konsultasi sebelum terhubung ke WhatsApp tim Kreasi Visual.
+          </div>
+
+          <form id="consult-form" novalidate>
+            <div class="form-field">
+              <label for="client-name">Nama Lengkap <span class="req-mark">*</span></label>
+              <input type="text" id="client-name" name="name" autocomplete="name" required aria-describedby="err-name">
+              <p class="field-error" id="err-name" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="business-name">Nama Bisnis / Brand <span class="req-mark">*</span></label>
+              <input type="text" id="business-name" name="business" autocomplete="organization" required aria-describedby="err-business">
+              <p class="field-error" id="err-business" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="service-select">Layanan Utama</label>
+              <select id="service-select" name="service">
+                <option value="Jasa Branding Bogor">Jasa Branding Bogor</option>
+                <option value="Jasa Pembuatan Website Bogor">Jasa Pembuatan Website Bogor</option>
+                <option value="Jasa Performance Marketing Bogor">Jasa Performance Marketing Bogor</option>
+                <option value="Jasa Pembuatan Video Marketing">Jasa Pembuatan Video Marketing</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="client-goal">Tantangan atau Target Bisnis <span class="req-mark">*</span></label>
+              <textarea id="client-goal" name="goal" rows="4" required aria-describedby="err-goal" placeholder="Contoh: Ingin merapikan identitas brand dan meningkatkan prospek dari iklan digital."></textarea>
+              <p class="field-error" id="err-goal" hidden></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+              Siapkan Ringkasan Konsultasi
+            </button>
+          </form>
+
+          <div id="consult-success" class="consult-success" hidden>
+            <h3>Ringkasan Konsultasi Siap Dikirim</h3>
+            <p>Salinan singkat kebutuhan Anda sudah dirangkum dan siap dikirim langsung ke WhatsApp Kreasi Visual.</p>
+            <pre class="brief-preview" id="brief-preview"></pre>
+            <div class="success-actions">
+              <a class="btn btn-primary" id="wa-send-link" href="https://wa.me/6289507063415" target="_blank" rel="noopener noreferrer">
+                Kirim via WhatsApp Kreasi Visual
+              </a>
+              <button type="button" class="btn btn-outline-dark" id="form-reset">Buat Ringkasan Baru</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand-mark" href="#top">
+          <span class="logo-placeholder">[LOGO]</span>
+          <span class="brand-name">Kreasi Visual</span>
+        </a>
+        <p>
+          Kreasi Visual adalah branding agency di Bogor yang membantu bisnis meningkatkan brand awareness, mendapatkan lebih banyak leads, dan meningkatkan penjualan.
+        </p>
+        <p>Melayani bisnis di Bogor, Jakarta, Depok, Tangerang, dan seluruh Indonesia.</p>
+      </div>
+
+      <div class="footer-links-group">
+        <nav aria-label="Tautan halaman">
+          <ul class="footer-links">
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#proses">Proses Kerja</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#konsultasi">Konsultasi</a></li>
+          </ul>
+        </nav>
+        <ul class="footer-links">
+          <li><a href="https://wa.me/6289507063415" target="_blank" rel="noopener noreferrer">WhatsApp: +62 895-0706-3415</a></li>
+          <li><a href="https://www.instagram.com/partnerdigitalmarketing/" target="_blank" rel="noopener noreferrer">Instagram @partnerdigitalmarketing</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>Copyright &copy; 2018-2026 Kreasi Visual. All rights reserved.</p>
+      <p>Melayani jasa digital marketing &amp; branding di Bogor dan Indonesia.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Panel (accessible & keyboard-closable) -->
+  <div class="wa-float">
+    <div class="wa-panel" id="wa-panel" role="region" aria-label="Bantuan cepat WhatsApp" hidden>
+      <div class="wa-panel-head">
+        <h3>Kreasi Visual</h3>
+        <button type="button" class="wa-close" id="wa-close" aria-label="Tutup panel WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4.5 4.5L13.5 13.5M13.5 4.5L4.5 13.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <p class="wa-panel-copy">Butuh respons cepat? Diskusikan kebutuhan branding atau website bisnis Anda langsung bersama tim kami.</p>
+      <a class="btn btn-primary wa-panel-link" href="https://wa.me/6289507063415" target="_blank" rel="noopener noreferrer">
+        Buka Chat WhatsApp
+      </a>
+    </div>
+
+    <button type="button" class="wa-toggle" id="wa-toggle" aria-expanded="false" aria-controls="wa-panel" aria-label="Buka panel konsultasi WhatsApp">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M20 11.5C20 16.1944 16.1944 20 11.5 20C9.991 20 8.574 19.606 7.347 18.916L4 20L5.084 16.653C4.394 15.426 4 14.009 4 12.5C4 7.8056 7.8056 4 12.5 4C16.868 4 20 7.132 20 11.5Z" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M9 10.5C9.5 12.5 11.5 14.5 13.5 15" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+</body>
+</html>
